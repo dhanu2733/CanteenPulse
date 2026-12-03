@@ -1,0 +1,2 @@
+canteen_id,arrived_at,service_start_at,service_completed_at,order_size,meal_period,counter_id,operational_phase
+1,2026-11-16T12:31:00Z,2026-11-16T12:38:30Z,2026-11-16T12:40:00Z,2,lunch,C1,before

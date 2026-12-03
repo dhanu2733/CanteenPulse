@@ -1,0 +1,2 @@
+canteen_id,food_item_id,date,meal_period,quantity_leftover,quantity_discarded,quantity_donated
+1,1,2026-11-16,lunch,12,6,4

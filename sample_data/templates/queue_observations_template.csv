@@ -1,0 +1,1 @@
+canteen_id,observed_at,queue_length,active_counters,available_staff,recent_avg_service_time_sec,order_complexity,meal_period,remaining_wait_minutes,source,notes

@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Databases
+*.db
+*.sqlite3
+*.db-journal
+*.db-wal
+
+# Model artefacts (regenerate with scripts/train_models.py)
+data_science/models/artifacts/*.joblib
+data_science/models/artifacts/*_meta.json
+!data_science/models/artifacts/.gitkeep
+
+# Generated reports / figures (regenerate with the data_science scripts)
+data_science/evaluation/figures/*.png
+data_science/reports/*.md
+data_science/datasets/processed/
+
+# Local test artefacts
+backend/tests/.artifacts/
+backend/tests/*.db
+.ipynb_checkpoints/
+
+# Android
+android/**/build/
+android/**/.gradle/
+android/.gradle/
+android/**/local.properties
+android/local.properties
+android/**/*.iml
+android/.idea/
+
+# OS / IDE / Logs
+.DS_Store
+Thumbs.db
+.vscode/
+*.log

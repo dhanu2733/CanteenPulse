@@ -1,0 +1,2 @@
+canteen_id,food_item_id,date,meal_period,quantity_sold,unit_price
+1,1,2026-11-16,lunch,108,70.00
